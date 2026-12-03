@@ -16,5 +16,6 @@
     </tbody>
   </table>
 </div>
+<?php require __DIR__ . '/../partials/addon.php'; ?>
 <p class="disclaimer">Yeh plan ek rule-based calorie estimate par bana hai, medical/clinical diet prescription nahi hai. Allergies, medical conditions ya pregnancy ke case mein qualified professional se review karwayein.</p>
 <a class="btn secondary" href="/dashboard">Back to dashboard</a>

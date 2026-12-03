@@ -83,6 +83,7 @@
       </tbody>
     </table>
   </div>
+  <?php require __DIR__ . '/../partials/addon.php'; ?>
   <section class="cta-band"><div><h2>Poora custom plan chahiye?</h2><p>Free account banayein, apna assessment bharein — hum turant ek personalized fat-loss meal plan dashboard mein de denge.</p></div><a class="btn light" href="/register">Shuru karein</a></section>
 </section>
 <?php endif; ?>

@@ -10,3 +10,9 @@
 .plan-table table{font-size:12px}
 .plan-table td{white-space:normal;vertical-align:top;min-width:150px}
 @media(max-width:760px){.bmi-layout,.free-plan-layout{grid-template-columns:1fr}}
+.addon-card{display:flex;gap:18px;align-items:flex-start;border:1px solid #e9ddb8;background:#fffaf0;border-radius:16px;padding:22px;margin:28px 0}
+.addon-card .addon-icon{font-size:34px;line-height:1}
+.addon-card h3{margin:0 0 6px}
+.addon-card p{margin:0 0 8px;color:var(--ink)}
+.addon-card .addon-note{font-size:12px;color:var(--muted);margin:10px 0 0}
+@media(max-width:760px){.addon-card{flex-direction:column}}
